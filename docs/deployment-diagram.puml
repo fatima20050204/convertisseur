@@ -1,0 +1,22 @@
+@startuml
+title Diagramme de déploiement - Convertisseur
+
+node "Poste utilisateur" {
+  artifact "Navigateur web" as nav
+}
+node "Serveur local (Fedora)" {
+  node "JVM Java 21" {
+    node "convertisseur-0.0.1-SNAPSHOT.jar" {
+      component "Tomcat embarqué\nport 8080" as tomcat
+      component "Contrôleur et services" as app
+      component "index.html, style.css, script.js" as web
+      file "etudiants.xsd" as xsd
+    }
+  }
+}
+
+nav <--> tomcat : HTTP
+tomcat --> app
+tomcat --> web
+app --> xsd
+@enduml

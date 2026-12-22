@@ -1,0 +1,26 @@
+@startuml
+title Diagramme de séquence - XML vers JSON ou YAML
+
+actor Utilisateur as U
+participant Interface as I
+participant ConversionController as C
+participant ConversionService as S
+participant XmlParserService as P
+
+U -> I : importe un XML et clique sur Convertir
+I -> C : POST /api/convertir
+C -> S : xmlVersJson(xml) / xmlVersYaml(xml)
+S -> P : valider(octets)
+P --> S : liste des erreurs
+alt XML valide
+  S -> P : lire(flux)
+  P --> S : Document DOM
+  S --> C : JSON ou YAML
+  C --> I : 200 et résultat
+  I --> U : affiche le résultat
+else XML invalide
+  S --> C : IllegalArgumentException
+  C --> I : 400 et message
+  I --> U : affiche l'erreur
+end
+@enduml
