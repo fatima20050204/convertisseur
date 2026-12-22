@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Convertisseur XML, JSON et YAML</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <h1>Convertisseur XML, JSON et YAML</h1>
+    <p>Le XML est validé avec le schéma etudiants.xsd.</p>
+</header>
+<main>
+    <fieldset>
+        <legend>Sens de la conversion</legend>
+        <label><input type="radio" name="type" value="xml-json" checked><span>XML → JSON</span></label>
+        <label><input type="radio" name="type" value="json-xml"><span>JSON → XML</span></label>
+        <label><input type="radio" name="type" value="xml-yaml"><span>XML → YAML</span></label>
+        <label><input type="radio" name="type" value="yaml-xml"><span>YAML → XML</span></label>
+    </fieldset>
+
+    <div class="actions">
+        <input type="file" id="fichier" accept=".xml" aria-label="Fichier à convertir">
+        <button id="convertir">Convertir</button>
+        <button id="telecharger" disabled>Télécharger</button>
+    </div>
+    <p id="message" role="status">Choisissez un fichier pour commencer.</p>
+
+    <div class="panneaux">
+        <section><h2>Fichier importé</h2><pre id="source"></pre></section>
+        <section><h2>Résultat</h2><pre id="resultat"></pre></section>
+    </div>
+</main>
+<script src="script.js"></script>
+</body>
+</html>

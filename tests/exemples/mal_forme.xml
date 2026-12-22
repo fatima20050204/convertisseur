@@ -1,0 +1,10 @@
+<etudiants>
+  <etudiant>
+    <id>1</id>
+    <nom>Alaoui
+    <prenom>Salma</prenom>
+    <email>salma.alaoui@exemple.com</email>
+    <filiere>Informatique</filiere>
+    <note>16.5</note>
+  </etudiant>
+</etudiants>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<etudiants>
+    <etudiant>
+        <id>1</id>
+        <nom>Alaoui</nom>
+        <prenom>Salma</prenom>
+        <email>salma.alaoui@exemple.com</email>
+        <filiere>Informatique</filiere>
+        <note>16.5</note>
+    </etudiant>
+    <etudiant>
+        <id>2</id>
+        <nom>Bennani</nom>
+        <prenom>Youssef</prenom>
+        <email>youssef.bennani@exemple.com</email>
+        <filiere>Réseaux</filiere>
+        <note>13</note>
+    </etudiant>
+</etudiants>

@@ -1,0 +1,14 @@
+{
+  "etudiants": {
+    "etudiant": [
+      {
+        "id": 1,
+        "nom": "Alaoui",
+        "prenom": "Salma",
+        "email": "salma",
+        "filiere": "Informatique",
+        "note": 16.5
+      }
+    ]
+  }
+}

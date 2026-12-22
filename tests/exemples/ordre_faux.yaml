@@ -1,0 +1,8 @@
+etudiants:
+  etudiant:
+  - id: 1
+    prenom: Salma
+    nom: Alaoui
+    email: salma.alaoui@exemple.com
+    filiere: Informatique
+    note: 16.5
