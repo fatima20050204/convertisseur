@@ -2,6 +2,10 @@
 
 Application web Java qui convertit des documents **XML ⇄ JSON** et **XML ⇄ YAML**, avec validation par un schéma **XSD**.
 
+## Vidéo récapitulative
+
+Ce projet a une vidéo récapitulative qui présente l’application et son fonctionnement en 3 minutes : [regarder la vidéo](LIEN_DE_LA_VIDEO).
+
 ## Fonctionnalités
 
 - Lecture du XML avec un parser DOM (`DocumentBuilder`)
@@ -65,6 +69,26 @@ src/main/resources/
 ├── etudiants.xsd
 └── static/                         interface
 ```
+
+## Diagrammes UML
+
+### Diagramme de classes
+
+![Diagramme de classes](docs/class-diagram.png)
+
+Code source : [class-diagram.puml](docs/class-diagram.puml)
+
+### Diagramme de séquence
+
+![Diagramme de séquence](docs/sequence-diagram.png)
+
+Code source : [sequence-diagram.puml](docs/sequence-diagram.puml)
+
+### Diagramme de déploiement
+
+![Diagramme de déploiement](docs/deployment-diagram.png)
+
+Code source : [deployment-diagram.puml](docs/deployment-diagram.puml)
 
 ## Tests
 
