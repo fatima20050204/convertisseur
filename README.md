@@ -2,10 +2,6 @@
 
 Application web Java qui convertit des documents **XML ⇄ JSON** et **XML ⇄ YAML**, avec validation par un schéma **XSD**.
 
-## Vidéo récapitulative
-
-Ce projet a une vidéo récapitulative qui présente l’application et son fonctionnement en 3 minutes : [regarder la vidéo](LIEN_DE_LA_VIDEO).
-
 ## Fonctionnalités
 
 - Lecture du XML avec un parser DOM (`DocumentBuilder`)
